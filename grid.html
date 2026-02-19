@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+  <style>
+  .container{ 
+  height: 100vh;
+  width: 100vw;
+    border: 2px solid black;
+    
+    display: grid;
+     /* grid-template-columns:  100px 100px 100px 100px ;
+    grid-template-rows: 100px 100px 100px 150px;  */
+    gap: 10px;
+    grid-template-columns:  2fr 2fr 2fr 2fr ;
+    grid-template-rows:4fr 4fr 4fr 4fr ; 
+
+     gap: 10px;
+
+  }
+  #text2{
+
+    text-align: start;
+    
+  }
+  
+
+  
+  
+#item1{
+    
+    background-color: aqua;
+    grid-column-start: 1;
+    grid-column-end: 4;
+    text-align: center;
+     font-size: 10px;
+}
+#item2{
+     
+        background-color: green;
+        grid-row-start: 2;
+        grid-row-end: 4;
+        text-align: center;
+}
+#item3{
+     /* text-align: end; */
+    /* background-color:red; */
+    border: 3px solid black;
+    grid-column-start: 2;
+    grid-column-end: 4;
+    
+}
+#item4{
+     
+    background-color: blue;
+    grid-column-start:2 ;
+    grid-column-end:3;
+}
+#item5{
+     
+    background-color: orange;
+    grid-column-start:3 ;
+    grid-column-end: 4;
+}
+#item6{
+     
+    background-color: antiquewhite;
+    grid-column-start:1 ;
+    grid-column-end: 4;
+}
+#login{
+
+      text-align:right;
+
+}
+#price{
+    text-justify: distribute-all-lines;
+   
+   color: black;
+
+
+}
+#product{
+          height: 150px;
+          width: 566px;
+}
+  </style>
+<body>
+   <div class="container">
+        <div  id="item1"><h1>header</h1>
+          <div id="login"><a  href="https://www.bing.com/search?q=log+in+page+design&form=ANNTH1&refig=6954029717544eb9b8254358942c19b7&pc=ASTS&pq=log+in&pqlth=6&assgl=18&sgcn=log+in+page+design&qs=HS&sgtpv=HS&smvpcn=0&swbcn=10&sctcn=0&sc=10-6&sp=1&ghc=0&cvid=6954029717544eb9b8254358942c19b7&clckatsg=1&hsmssg=0"> log in</a></div>
+          
+        
+        </div>
+        <div  id="item2" >
+            <select name="" id="" >
+              <OPtion>categories</OPtion>
+             <option value="">book</option>
+             <option value="">jacket</option>
+              <option value="">toy</option>
+              <option value="">shoes</option>
+                                                                    
+            </select>
+            
+            </div>
+        <div  id="item3">                 
+            <div>   <img src="https://tse2.mm.bing.net/th/id/OIP.VoXXZWHOcYsMtnjlLJJUFgHaEh?rs=1&pid=ImgDetMain&o=7&rm=3" alt="" id="product"></div>
+             <div id="price">price=250 rs</div>
+           
+        </div>
+        <div id="item4">content</div>
+        <div  id="item5">content</div>
+        <div id="item6">footer</div>
+        
+        
+
+          
+          
+   </div>
+
+
+
+    
+</body>
+</html>
